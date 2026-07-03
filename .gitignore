@@ -1,0 +1,17 @@
+# virtual environments
+.venv/
+venv/
+
+# jupyter
+.ipynb_checkpoints/
+
+# python
+__pycache__/
+*.pyc
+
+# regenerated data caches (the notebook re-fetches these on every run)
+data/raw_hourly.csv
+data/cleaned_hourly.csv
+
+# OS
+.DS_Store
